@@ -1,9 +1,9 @@
 # Strategic Discovery Map (Module 1)
 
-#Version 1
+## Version 1
 <img width="975" height="544" alt="image" src="https://github.com/user-attachments/assets/d2428143-26ba-4510-883f-a47856b0a34c" />
 
-#Version 3
+## Version 3
 
 > **Target Segment:** Busy professionals aged 25–40 who know they should drink more water but forget during packed workdays.  
 > **Sprint Goal:** Validate core value propositions, logging friction thresholds, and monetization willingness before committing to v1 engineering.
@@ -107,4 +107,3 @@
 - **Write one feature that looks “correct” for the app but has zero strategic weight, you have no idea if it helps the company make money or whether a single user actually asked for it.:** "Custom cup icons and dark mode UI" in the "Onboarding & Customization" area
 - **Compare V3 to your Step 1 baseline. What changed, and is the output objectively better, did the AI get smarter, or did your added PM knowledge (JTBD, effort/impact, retention) force it to be useful?:** I think the most complete prompt with PM knowledge, forcing the AI to give some specific output made the final result in V3 much more useful and complete
 - **Key takeaway: how does this prove the PM’s role is to think while the AI’s role is to execute?:** just asking for a product without giving any deeper strategy, priorities and where to focus was delivering a very simplistic outcome that, made it, almost impossible to translate into a real product.
-[strategic-map.md](https://github.com/user-attachments/files/35618788/strategic-map.md)
