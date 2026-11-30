@@ -1,9 +1,9 @@
-[discovery_sprint_mindmap.md](https://github.com/user-attachments/files/35619069/discovery_sprint_mindmap.md)# Strategic Discovery Map (Module 1)
-Version 1
+# Strategic Discovery Map (Module 1)
+
+#Version 1
 <img width="975" height="544" alt="image" src="https://github.com/user-attachments/assets/d2428143-26ba-4510-883f-a47856b0a34c" />
 
-Version 3
-[Uploadi# Discovery Sprint Mindmap: Hydration App (Busy Adults, 25–40)
+#Version 3
 
 > **Target Segment:** Busy professionals aged 25–40 who know they should drink more water but forget during packed workdays.  
 > **Sprint Goal:** Validate core value propositions, logging friction thresholds, and monetization willingness before committing to v1 engineering.
