@@ -1,7 +1,7 @@
 # Problem Hook & Value Proposition (Module 1)
 
 
-## 1. Chosen scenario: ## RouteLogic Velocity 
+## 1. Chosen scenario:  RouteLogic Velocity 
 It is the most attractive and fits my current job and expertise in the better way.
 
 ## 2. The strategic crisis
