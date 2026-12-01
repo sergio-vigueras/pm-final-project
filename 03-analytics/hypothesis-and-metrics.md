@@ -1,17 +1,29 @@
-# Hypothesis & Success Metrics
+# Hypothesis & Success Metrics (Module 3)
 
-> **Module 3 · ★ Deliverable 3.** Repo file `03-analytics/hypothesis-and-metrics.md` — part of your submission.
-> Do the lab in the **Module 3 · Exercise Guide** (linked from the Module 3 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It feeds the **Problem, Value & Hypothesis** slide of your Module 6 final deck.
+## Pre-work · Hypothesis check
+- **Role , who you are solving for (from M2):** Persona 1: The Live Fleet Dispatcher Role: A frontline operations coordinator responsible for monitoring active fleets, resolving mid-shift exceptions, and keeping dozens of time-sensitive deliveries on schedule.
+- **Goal , what this user is ultimately trying to achieve:** To spot stalled routes immediately and push urgent stop reassignments to drivers in seconds without ever leaving the dispatch console.
+- **Friction / moment of misery , the specific pain blocking their goal:** During an urgent delivery emergency, the dispatcher faces a noisy, reporting-heavy console where driver status updates lag by 20 to 60 minutes, leaving completed stops falsely marked as "in progress." When they attempt a live route modification inside RouteLogic, the change takes 8 to 15 minutes to reach the driver's device and triggers no push notification, forcing the dispatcher to abandon the platform and run active emergency dispatch over WhatsApp and 20-minute recovery phone calls so drivers don't execute stale routes.
+- **Current workaround , the external tool or manual process they rely on (M2):** During an urgent delivery emergency, The Live Fleet Dispatcher bypasses RouteLogic's cluttered, lagging console by stitching together a "shadow dispatch stack" made of WhatsApp, SMS text messaging, direct voice phone calls, and manual manifest reconstruction (referencing drivers' morning screenshots or paper manifests).
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** We must solve the risk of losing our biggest customer and falling behind the market by addressing the extra clutter that forces dispatchers to leave RouteLogic during urgent delivery emergencies.
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** For daily fleet dispatchers, we will hide the extra clutter to give them a fast, simple way to manage live deliveries because our biggest customer is already testing a faster rival and everyday users are stopping using our tool.
 
-## Finalized product hypothesis
+## Read your data snapshots
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** _(not filled in)_
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** _(not filled in)_
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** _(not filled in)_
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** Frontline operations coordinator
+No, actually, 2 core and high friction features have a high adoption (+75). Shift Scheduling Module matches the moment of misery.
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** Yes, it matches that as soon as emergency route tasks pop up the workflow should be abandon before reaching the shift scheduling module that matches the moment of misery
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** Scheduling (orange - weak)
 
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
-
-## Success metrics
-
-| Metric | Type | Target | Why it matters |
-|---|---|---|---|
-| _North-star_ | | _____ | _____ |
-| _Leading indicator_ | | _____ | _____ |
-| _Guardrail_ | | _____ | _____ |
+## Step 3 · Craft your hypothesis
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** During an urgent delivery emergency, the dispatcher faces a noisy, reporting-heavy console where driver status updates lag by 20 to 60 minutes, leaving completed stops falsely marked as "in progress." When they attempt a live route modification inside RouteLogic, the change takes 8 to 15 minutes to reach the driver's device and triggers no push notification, forcing the dispatcher to abandon the platform and run active emergency dispatch over WhatsApp and 20-minute recovery phone calls so drivers don't execute stale routes.
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** CSAT score:  Scheduling = 2.6
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** The Live Fleet Dispatcher, a frontline operations coordinator keeping active deliveries on schedule, needs to spot stalled routes and push urgent reassignments instantly, but is blocked during emergencies by a cluttered console, lagging statuses, and silent sync delays that force them to abandon RouteLogic for WhatsApp and phone calls.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** During delivery emergencies, a cluttered, reporting-heavy console paired with lagging driver statuses and silent reassignment sync delays breaks real-time trust, forcing dispatchers to abandon RouteLogic for WhatsApp and phone calls so drivers don't execute stale routes.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** Higher adoption of the 'Shift Scheduling Module' and a reduction of abandon of the RouteLogic app after reaching the compliance checks
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** CSAT score for Scheduling feature +  Shift Scheduling Module adoption
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** Coordinator NPS
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** 6 weeks
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on dispatcher feedback showing that console clutter, lagging statuses, and silent sync delays force teams off RouteLogic onto WhatsApp during emergencies—confirmed by a 2.6 Scheduling CSAT and 42% Shift Scheduling Module adoption—I believe that removing clutter and enabling instant emergency reassignments for Live Fleet Dispatcher will result in higher Shift Scheduling Module adoption and lower post-compliance app abandonment, as measured by a 25% increase in CSAT score for the Scheduling feature and Shift Scheduling Module adoption. I will protect Coordinator NPS and will make a go/no-go decision after 6 weeks.
