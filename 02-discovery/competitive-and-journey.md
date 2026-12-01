@@ -1,4 +1,3 @@
-[competitive-and-journey.md](https://github.com/user-attachments/files/35683791/competitive-and-journey.md)
 # Competitive Analysis & Journey Map (Module 2)
 
 ## Responses
@@ -22,4 +21,4 @@ Role: A frontline operations coordinator responsible for monitoring active fleet
 - Live fleet board ignored due to false statuses: Under Lagged Dispatcher Dashboard Telemetry (Medium), status updates lag by 20 to 60 minutes, leaving completed stops falsely marked as "in progress" and "eroding dispatcher trust in live fleet boards."
 
 - Emergency workarounds eating 20 minutes at a time: Under Mid-Route Crashes and State Loss (Critical), routes over ~40 stops fatally crash on Android 12/13 and wipe remaining stop lists, "forcing manual server reloads or dispatcher phone calls that cost up to 20 minutes per incident."
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** 02-discovery/journey-map.html
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://github.com/sergio-vigueras/pm-final-project/blob/main/02-discovery/journey-map.md
