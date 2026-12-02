@@ -18,4 +18,6 @@
 ## Generate your interactive roadmap
 - **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** Yes
 - **What I cut, and the “no” I’m protecting the scope from:** _(not filled in)_
-- **Prototype/roadmap screenshot link (paste into your deliverables):** "C:\Users\SGVI\Downloads\gemini-code-1796218674890.html"
+- **Prototype/roadmap screenshot link (paste into your deliverables):
+  
+<img width="702" height="838" alt="image" src="https://github.com/user-attachments/assets/838df66e-2cb4-479b-a8c5-4db97375f7ae" />
