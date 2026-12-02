@@ -1,4 +1,3 @@
-[roadmap-prd-prototype (3).md](https://github.com/user-attachments/files/35746729/roadmap-prd-prototype.3.md)
 # Roadmap, PRD & Prototype (Module 4)
 
 ## Your strategic anchors
