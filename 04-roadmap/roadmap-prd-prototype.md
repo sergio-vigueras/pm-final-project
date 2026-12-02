@@ -1,23 +1,21 @@
-# Roadmap, PRD & Prototype
+# Roadmap, PRD & Prototype (Module 4)
 
-> **Module 4 · ★ Deliverable 4.** Repo file `04-roadmap/roadmap-prd-prototype.md` — part of your submission.
-> Do the lab in the **Module 4 · Exercise 1 Guide** (linked from the Module 4 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It becomes the **Roadmap, PRD & Prototype** slide of your Module 6 final deck. (Your Module 4 · Exercise 2 PRD sprint lands in `prd-and-prototype.md`.)
+## Your strategic anchors
+- **Persona (M2), who are you solving for?:** Persona 1: The Live Fleet Dispatcher Role: A frontline operations coordinator responsible for monitoring active fleets, resolving mid-shift exceptions, and keeping dozens of time-sensitive deliveries on schedule.
+- **Primary success metric (M3), your leading indicator:** CSAT score for Scheduling feature + Shift Scheduling Module adoption
+- **Moment of misery (M2), the specific friction blocking the goal:** During an urgent delivery emergency, the dispatcher faces a noisy, reporting-heavy console where driver status updates lag by 20 to 60 minutes, leaving completed stops falsely marked as "in progress." When they attempt a live route modification inside RouteLogic, the change takes 8 to 15 minutes to reach the driver's device and triggers no push notification, forcing the dispatcher to abandon the platform and run active emergency dispatch over WhatsApp and 20-minute recovery phone calls so drivers don't execute stale routes.
+- **Guardrail metric (M3), what must not drop or break:** Coordinator NPS
 
-## High-level product roadmap
+## Scan the backlog & set a human baseline
+- **My instinctive “quick wins” before touching the AI (2 to 3 feature IDs + why):** - B6: Driver Alert Notifications: Low effort to implement and solve one of the most critical failures
+- B1: One-click compliance checklist: Avoid heavy workload at the compliance step where coordinators abandon the app before reaching Shift Scheduling
 
-_Future direction, key milestones, and phased execution over time._
+## Audit, override & decide
+- **Where did you override the AI? (feature + old vs. new score + why):** B1 - One-clock compliance checklist. AI gave a value of 2. But this is a critical point where coordinators leave the app. I have overrided with a 4
+- **Did the AI over-value a Sales/Eng request your M2 interviews don’t support?:** No
+- **Did it underweight something your M3 cohort/funnel data strongly supports?:** Yes, in the same point I have override the AI result.
 
-_____
-
-## PRD snippets
-
-_The key elements of your simplified PRD._
-
-_____
-
-## Wireframes / prototype
-
-_A visual or interactive model of your proposed solution._
-
-_[screenshot or link to your prototype]_
+## Generate your interactive roadmap
+- **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** Yes
+- **What I cut, and the “no” I’m protecting the scope from:** _(not filled in)_
+- **Prototype/roadmap screenshot link (paste into your deliverables):** "C:\Users\SGVI\Downloads\gemini-code-1796218674890.html"
