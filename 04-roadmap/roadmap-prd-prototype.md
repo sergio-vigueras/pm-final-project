@@ -1,3 +1,4 @@
+[roadmap-prd-prototype (3).md](https://github.com/user-attachments/files/35746729/roadmap-prd-prototype.3.md)
 # Roadmap, PRD & Prototype (Module 4)
 
 ## Your strategic anchors
@@ -16,8 +17,13 @@
 - **Did it underweight something your M3 cohort/funnel data strongly supports?:** Yes, in the same point I have override the AI result.
 
 ## Generate your interactive roadmap
-- **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** Yes
-- **What I cut, and the “no” I’m protecting the scope from:** _(not filled in)_
-- **Prototype/roadmap screenshot link (paste into your deliverables):
-  
-<img width="702" height="838" alt="image" src="https://github.com/user-attachments/assets/838df66e-2cb4-479b-a8c5-4db97375f7ae" />
+- **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** B1 · One-Click Compliance Checklist
+Reclaims admin time for marginal Coordinator NPS lift, but ignores live scheduling emergencies and consumes backend mapping effort across 3 accounts.
+B6 · Driver Alert Notifications
+Directly attacks the Moment of Misery by alerting drivers on live route changes, cutting emergency WhatsApp and recovery calls.
+- **What I cut, and the “no” I’m protecting the scope from:** B2 · Smart Daily Report Auto-Fill, Doubles down on the reporting-heavy bloat the persona resents while burning both engineers on AI accuracy and edge cases.
+B4 · Mobile-First Coordinator Dashboard, Impossible to ship in 4 weeks with 2 engineers, and putting a mobile wrapper on 20–60 minute stale data still drives dispatchers to WhatsApp.
+B7 · Contextual AI ETA Display, Surfacing predictive ETAs on top of 20–60 minute stale stop statuses erodes trust and adds console noise—explaining its 11% adoption.
+B8 · Fleet Analytics Manager View, Built for executives and Sales demos rather than the Live Fleet Dispatcher, delivering zero lift to Scheduling CSAT or Coordinator NPS.
+- **Prototype/roadmap screenshot link (paste into your deliverables):** 
+<img width="702" height="838" alt="image" src="https://github.com/user-attachments/assets/a5d7df2b-1e41-4aa2-8859-13b5b13ab9b9" />
